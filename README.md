@@ -37,3 +37,16 @@ En muchos institutos todos los equipos comparten la misma red (secretaria, profe
 
 #### Nuestra solucion:
 Diseñar y simular  en GNS3 una red ordenada. segura y facil de repetir en otros centros. Dividiremos la red en tres zonas separadas: una para administración y profesores, otra para alumnos y visitas, y una tercera para los servicios abiertos a internet (web y correo).
+
+
+### 2.3. Alcance inicial y relacion con los modulos del ciclo
+
+Para esta primera version del proyecto nos hemos marcado dejar funcionando el esquema completo de la red simulada en GNS3 con los servidores principales, la gestion de usuarios y carpetas compartidas, el correo, la pagina web coorporativa, la medidas de seguridad y toda la documentacion necesaria.
+
+Este proyecto nos permite juntar lo que hemos aprendido en los distintos modulos de 2do de SMX.
+
+#### Redes locales:
+Disñeo, instalacion y separacion de  las diferentes zonas de red.
+
+#### Seguridad informatica:
+Proteccion de los equipos, control de accesos y copias de seguridad.
