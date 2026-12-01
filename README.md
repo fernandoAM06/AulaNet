@@ -26,3 +26,14 @@ Elegimos trabajar juntos porque nos entendemos muy bien, aunque la no las mayori
 ### 2.1. Clasificacion del proyecto 
 
 En primer lugar, clasificamos nuestro proyecto dentro de la plataforma educativa en la categoria de Proyecto de desarrollo > Sistemas. Esta categoria encaja con la que vamos a montar, ya que el trabajo principal consiste en diseñar la red de una empresa o centro, configurar servidores, preparar servicios basicos(como DHCP, DNS, web y correo) y aplicar medidas de seguridad y copias de seguridad.
+
+
+### 2.2. Definicion de la idea y problema a resolver
+
+Tras validar nuestra propuesta con el profesor, definimos el proyecto bajo el nombre de AulaNet, una empresa virtual dedicada a diseñar y montar redes seguras para institutos y centros educativos perqueños o medianos.
+
+#### Problema detectado: 
+En muchos institutos todos los equipos comparten la misma red (secretaria, profesores, WI-FI del alumnado), lo que en riesgo la privacidad de los datos y la seguridad del centro. Ademas, muchos centros no cuentan con un tecnico informatico propio y contratar empresas externas resulta muy caro.
+
+#### Nuestra solucion:
+Diseñar y simular  en GNS3 una red ordenada. segura y facil de repetir en otros centros. Dividiremos la red en tres zonas separadas: una para administración y profesores, otra para alumnos y visitas, y una tercera para los servicios abiertos a internet (web y correo).
