@@ -77,3 +77,14 @@ Red WI-FI aislada donde solo pueden salir a internet sin ver los equipos de secr
 
 #### VLAN 30 (Servidores del centro/DMZ - 10.30.30.0/24):
 Zona centralizada donde estaran los servidores de web, correro, DNS y DHCP.
+
+#### Servicios basicos y seguridad:
+Los equipos recibiran su IP automaticamente (DHCP), podran entrar a la paginas por su nombre(DNS), cada trabajador entra su usuario con sus carpetas y correo, y se haran copias de seguridad mediante scripts en Bash.
+
+#### Roles definidos:
+diferenciamos tres tipos de usuarios: Administradores (nosotros, los tecnicos de AulaNet con control total), Usuarios (profesores y secretaria con acceso a sus carpetas y correo), Visitantes (alumnos conectados al WI-FI con permiso unicamente para navegar por internet).
+
+
+### 3.3. Herramientas, gestión de riesgos y criterios de exito
+
+Todo el entorno se montara de forma simulada utilizando GNS3 junto con VirtualBox, utiizando imagenes de routers/switches Cisco y Ubuntu Server.
