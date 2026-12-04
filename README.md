@@ -50,3 +50,16 @@ Disñeo, instalacion y separacion de  las diferentes zonas de red.
 
 #### Seguridad informatica:
 Proteccion de los equipos, control de accesos y copias de seguridad.
+
+#### Aplicaciones Web:
+Creación y puesta en marcha de la pagina web de la empresa.
+
+#### Ofimatica y Digitalización:
+Gestion de datos de usuarios, presupuestos, documentacion y explicación de como se trabaja la empresa.
+
+
+## Fase 3: Definición del proyecto (Documento funcional)
+
+### 3.1. Elaboracion y validación del documento funcional
+
+Antes de empezar a montar y aconfigurar las maquinas virtuales, redactamos el Documento funcional del proyecto AulaNet, el cual cuando lo presentamos tuvimos algunos fallos y tuvimos que corregirlos varias veces pero al final lo valido. Este documento nos sirvio de guia para tener claro lo que teniamos que teniamos que hacer en nuestra red, comó se va a organizar y que pruebas tendriamos que hacer para que todo funcionara bien.
