@@ -88,3 +88,7 @@ diferenciamos tres tipos de usuarios: Administradores (nosotros, los tecnicos de
 ### 3.3. Herramientas, gestión de riesgos y criterios de exito
 
 Todo el entorno se montara de forma simulada utilizando GNS3 junto con VirtualBox, utiizando imagenes de routers/switches Cisco y Ubuntu Server.
+
+Ademas dejamos previstos los posibles problemas que pueden surgir durante el montaje (como que el ordenador vaya lento con todas las maquinas encendidas, errores de red o que corronpa el archivo de GNS3) y como evitarlos: necesrias en cada momento, probando paso a paso y guardando copias semanales del proyecto. Por ultimo, fijamos una lista de pruebas finales (recibir Ip por DHCP, entrar por DNS, probar el correo y restaurar un archovo borrado) para dar el proyecto por terminado.
+
+
