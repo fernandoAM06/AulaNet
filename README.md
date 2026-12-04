@@ -62,4 +62,18 @@ Gestion de datos de usuarios, presupuestos, documentacion y explicación de como
 
 ### 3.1. Elaboracion y validación del documento funcional
 
-Antes de empezar a montar y aconfigurar las maquinas virtuales, redactamos el Documento funcional del proyecto AulaNet, el cual cuando lo presentamos tuvimos algunos fallos y tuvimos que corregirlos varias veces pero al final lo valido. Este documento nos sirvio de guia para tener claro lo que teniamos que teniamos que hacer en nuestra red, comó se va a organizar y que pruebas tendriamos que hacer para que todo funcionara bien.
+Antes de empezar a montar y aconfigurar las maquinas virtuales, redactamos el Documento funcional del proyecto AulaNet, el cual cuando lo presentamos tuvimos algunos fallos y tuvimos que corregirlos varias veces pero al final lo valido el tutor. Este documento nos sirvio de guia para tener claro lo que teniamos que teniamos que hacer en nuestra red, comó se va a organizar y que pruebas tendriamos que hacer para que todo funcionara bien.
+
+
+### 3.2. Requisitos principales y roles de usuario:
+
+Para organizar el funcionamiento del instituto, definimos lo que el sistema debe hacer (requisitos funcionales) y como debe compaortarse (requisitos no funcionales):
+
+#### VLAN 10 (Administracion y profesores - 10.10.10.0/24):
+Zona privada con acceso a carpetas compartidas y gestion del centro.
+
+#### VLAN 20 (Alumnos y visitantes - 10.20.20.0/24):
+Red WI-FI aislada donde solo pueden salir a internet sin ver los equipos de secretaria o profesores.
+
+#### VLAN 30 (Servidores del centro/DMZ - 10.30.30.0/24):
+Zona centralizada donde estaran los servidores de web, correro, DNS y DHCP.
